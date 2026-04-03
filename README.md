@@ -124,13 +124,15 @@ plateforme-ia-hybride/
 
 ### Variables d'environnement
 
-Pour la production, créez un fichier `.env` :
+Pour la production, créez un fichier `.env` (non commité dans Git) :
 
 ```
 GROQ_API_KEY=votre-cle-api-groq
 DEBUG=False
 SECRET_KEY=votre-cle-secrete-django
 ```
+
+⚠️ **Important** : Le fichier `.env` est dans `.gitignore` et ne doit jamais être commité.
 
 ### Paramètres Django
 
